@@ -1,0 +1,16 @@
+# Dependências
+**/node_modules/
+
+# Variáveis de ambiente e senhas
+**/.env
+**/.env.*
+
+# Arquivos gerados
+**/dist/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
